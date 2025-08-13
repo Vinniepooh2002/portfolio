@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - My Portfolio{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="container">
+        <h1>Hello, I'm [Your Name]</h1>
+        <p>A Passionate Python Developer</p>
+    </div>
+</section>
+
+<section id="about" class="container content-section">
+    <h2>About Me</h2>
+    <p>
+        Welcome to my portfolio! I am a developer specializing in Python and Flask. I love building web applications that are clean, efficient, and user-friendly. Feel free to look at my projects and get in touch!
+    </p>
+</section>
+
+<section id="projects" class="container content-section">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+        <div class="project-card">
+            <h3>Project One</h3>
+            <p>A brief description of your first amazing project. Explain the technology used and its purpose.</p>
+        </div>
+        <div class="project-card">
+            <h3>Project Two</h3>
+            <p>A brief description of your second amazing project. Explain the technology used and its purpose.</p>
+        </div>
+        <div class="project-card">
+            <h3>Project Three</h3>
+            <p>A brief description of your third amazing project. Explain the technology used and its purpose.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="container content-section">
+    <h2>Contact Me</h2>
+    <form action="{{ url_for('submit_form') }}" method="post" class="contact-form">
+        <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+</section>
+{% endblock %}
